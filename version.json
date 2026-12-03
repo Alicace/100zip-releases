@@ -1,8 +1,8 @@
 {
   "version": "0.5.26",
   "release_url": "https://github.com/Alicace/100zip-releases/releases/tag/v0.5.26",
-  "published_at": "2026-12-02",
-  "release_notes": "修复全新安装后首次打开需停用再启用的启动与目录权限问题；修复超百个批量任务状态计数与筛选切换异常；拦截 Edge 等浏览器自动填充误注入路径与密码框；增加 Ed25519 + SHA-256 包体与内嵌前端完整性校验。",
+  "published_at": "2026-12-03",
+  "release_notes": "修复全新安装后首次打开需停用再启用的启动与目录权限问题；新增两档卸载清理向导及重装自动重置浏览器本地缓存；新增 .dzip / .dz 压缩包直接打开、扫描与解压支持；修复超百个批量任务状态计数与筛选切换异常；拦截 Edge 等浏览器自动填充误注入路径与密码框；增加 Ed25519 + SHA-256 包体与内嵌前端完整性校验。",
   "downloads": {
     "x86_64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.26/100zip_0.5.26_x86_64.fpk",
     "arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.26/100zip_0.5.26_arm64.fpk"
