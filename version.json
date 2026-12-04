@@ -1,10 +1,10 @@
 {
-  "version": "0.5.27",
-  "release_url": "https://github.com/Alicace/100zip-releases/releases/tag/v0.5.27",
-  "published_at": "2026-12-03",
-  "release_notes": "新增两档卸载清理向导及重装后自动重置浏览器本地缓存；新增 .dzip / .dz 压缩包直接打开、扫描与解压支持；优化应用商店简介与电脑/平板/手机三端响应式界面布局；完善双架构官方签名打包。",
+  "version": "0.5.28",
+  "release_url": "https://github.com/Alicace/100zip-releases/releases/tag/v0.5.28",
+  "published_at": "2026-12-04",
+  "release_notes": "新增纯 Go 原生 Quake Dzip (.dz/.dzip) v1.x/v2.9 解码引擎，支持 pak 包重组、.dem 录像还原、全条目类型及 CRC32 校验，同时保持对非 DZ 魔数伪装压缩包的自动回退兼容；同步更新静态资源版本缓存与双架构官方签名打包。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.27/100zip_0.5.27_x86_64.fpk",
-    "arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.27/100zip_0.5.27_arm64.fpk"
+    "x86_64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.28/100zip_0.5.28_x86_64.fpk",
+    "arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.28/100zip_0.5.28_arm64.fpk"
   }
 }
