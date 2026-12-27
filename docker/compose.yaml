@@ -1,0 +1,36 @@
+services:
+  zip:
+    image: 100zip:0.6.0
+    pull_policy: never
+    user: "${ZIP_UID:-1000}:${ZIP_GID:-1000}"
+    environment:
+      TZ: "${ZIP_TZ:-Asia/Shanghai}"
+    ports:
+      - "127.0.0.1:${ZIP_PORT:-8737}:8737"
+    volumes:
+      - type: bind
+        source: "${ZIP_CONFIG:?set ZIP_CONFIG to a private directory}"
+        target: /config
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${ZIP_INPUT:?set ZIP_INPUT to the input directory}"
+        target: /input
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${ZIP_OUTPUT:?set ZIP_OUTPUT to the output directory}"
+        target: /output
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=256m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    cpus: 2
+    mem_limit: 2g
+    pids_limit: 256
+    stop_grace_period: 60s
+    restart: unless-stopped

@@ -1,10 +1,12 @@
 {
-  "version": "0.5.29",
-  "release_url": "https://github.com/Alicace/100zip-releases/releases/tag/v0.5.29",
-  "published_at": "2026-12-04",
-  "release_notes": "包内文件改为可展开/折叠的多级目录树，支持目录递归勾选与文件搜索；新增选中项直接解压到目标根目录，自动移除公共父目录；修复设置页右侧内容在电脑、平板和手机端被压缩、裁切或与底部导航遮挡的问题。",
+  "version": "0.6.0",
+  "release_url": "https://github.com/Alicace/100zip-releases/releases/tag/v0.6.0",
+  "published_at": "2026-12-27",
+  "release_notes": "密码弹窗支持直接选用密码库，批量扫描可区分压缩包与 ISO。新增 ZIP Zstandard、Lzip 读取、格式转换、校验与损坏 ZIP 部分提取，改进分卷、冲突处理、任务进度和移动端布局。新增目录监控、定时压缩和双架构 Docker 独立版。",
   "downloads": {
-    "x86_64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.29/100zip_0.5.29_x86_64.fpk",
-    "arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.5.29/100zip_0.5.29_arm64.fpk"
+    "x86_64": "https://github.com/Alicace/100zip-releases/releases/download/v0.6.0/100zip_0.6.0_x86_64.fpk",
+    "arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.6.0/100zip_0.6.0_arm64.fpk",
+    "docker_amd64": "https://github.com/Alicace/100zip-releases/releases/download/v0.6.0/100zip-0.6.0-Docker-amd64.zip",
+    "docker_arm64": "https://github.com/Alicace/100zip-releases/releases/download/v0.6.0/100zip-0.6.0-Docker-arm64.zip"
   }
 }
